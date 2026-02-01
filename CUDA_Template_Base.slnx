@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CUDA_Template_Base/CUDA_Template_Base.vcxproj" Id="075a6e93-cfa9-4975-8473-b2e4429eb29e" />
+</Solution>
